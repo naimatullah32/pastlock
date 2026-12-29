@@ -1,0 +1,15 @@
+{
+  "name": "pastlock",
+  "version": "0.1.0",
+  "description": "Was a hacked package ever in your project? Checks the whole git history of your lockfiles against 238,000 known malicious packages.",
+  "type": "module",
+  "bin": { "pastlock": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "data", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.12" },
+  "scripts": { "test": "node --test test/pastlock.test.js" },
+  "keywords": ["supply-chain", "security", "malware", "lockfile", "npm", "pypi", "git", "incident-response", "cli"],
+  "author": "Niamat Ullah (https://github.com/naimatullah32)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/naimatullah32/pastlock.git" }
+}
